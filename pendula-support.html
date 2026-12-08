@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pendula サポート / Support</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+      "Yu Gothic", Meiryo, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.8;
+    background: #f7f7f8;
+    color: #1c1c1e;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121214; color: #eaeaec; }
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+  }
+  header.page-head {
+    padding: 8px 0 20px;
+  }
+  h1 {
+    font-size: 1.5rem;
+    margin: 0 0 4px;
+  }
+  .subtitle {
+    font-size: 0.95rem;
+    opacity: 0.7;
+    margin: 0;
+  }
+  .lang-toggle {
+    display: flex;
+    gap: 8px;
+    margin: 20px 0 28px;
+    position: sticky;
+    top: 0;
+    background: #f7f7f8;
+    padding: 10px 0;
+    z-index: 10;
+  }
+  @media (prefers-color-scheme: dark) {
+    .lang-toggle { background: #121214; }
+  }
+  .lang-toggle button {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    border: 1px solid #c7c7cc;
+    border-radius: 10px;
+    background: #ffffff;
+    color: inherit;
+    cursor: pointer;
+  }
+  @media (prefers-color-scheme: dark) {
+    .lang-toggle button { background: #1e1e21; border-color: #3a3a3d; }
+  }
+  .lang-toggle button.active {
+    background: #007aff;
+    border-color: #007aff;
+    color: #ffffff;
+    font-weight: 600;
+  }
+  section.policy { display: none; }
+  section.policy.active { display: block; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 28px 0 10px;
+    border-bottom: 1px solid #d1d1d6;
+    padding-bottom: 6px;
+  }
+  @media (prefers-color-scheme: dark) {
+    h2 { border-bottom-color: #3a3a3d; }
+  }
+  p, li { font-size: 0.98rem; }
+  ul { padding-left: 1.3em; }
+  .meta {
+    font-size: 0.9rem;
+    opacity: 0.75;
+    margin-bottom: 20px;
+  }
+  a { color: #007aff; word-break: break-all; }
+  .contact-box {
+    margin-top: 12px;
+    padding: 16px;
+    border: 1px solid #d1d1d6;
+    border-radius: 12px;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    .contact-box { background: #1e1e21; border-color: #3a3a3d; }
+  }
+  footer {
+    margin-top: 40px;
+    font-size: 0.82rem;
+    opacity: 0.6;
+    text-align: center;
+  }
+
+  h3 { font-size: 1.02rem; margin: 22px 0 6px; }
+  .home { font-size: 0.9rem; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-head">
+    <h1>Pendula</h1>
+    <p class="subtitle">サポート / Support</p>
+    <p class="home"><a href="index.html">&larr; トップに戻る / Back to Home</a></p>
+  </header>
+
+  <div class="lang-toggle">
+    <button type="button" id="btn-ja" class="active" onclick="showLang('ja')">日本語</button>
+    <button type="button" id="btn-en" onclick="showLang('en')">English</button>
+  </div>
+
+  <section id="support-ja" class="policy active">
+
+    <p class="meta">アプリ: Pendula — Chaos &amp; Sound（開発者: chubbyjon）<br>
+    画面は33の言語に対応しています（端末の言語に自動で合わせます）。</p>
+
+    <h2>振り子の動かし方</h2>
+
+    <h3>開いても振り子が動きません</h3>
+    <p>開いた直後は止まった状態です。<strong>「スタート」</strong>を押すと動き始めます。もう一度押すと「ストップ」で止まります。
+    <strong>「リセット」</strong>を押すと、振り子は最初の位置に戻ります。</p>
+    <p>振り子をつまんで好きな位置まで動かしてから「スタート」を押すと、そこから落ち始めます。同じ場所から始めたつもりでも
+    毎回ちがう軌跡になりますが、故障ではありません。ごくわずかな差がどんどん広がっていく「カオス」という性質で、
+    このアプリが見せようとしているものそのものです。</p>
+
+    <h3>振り子の本数や関節の数を変えたい</h3>
+    <p>画面上部の設定から、<strong>本数を1〜4</strong>、<strong>段数（関節の数）を2〜4</strong>の範囲で選べます。
+    段数を増やすほど動きは複雑になり、本数を増やすと複数の振り子が同時に走ります。</p>
+
+    <h3>見た目の色を変えたい</h3>
+    <p>上部の色見本から4種類（Neon・Aurora・Sunset・Mono）を選べます。</p>
+
+    <h2>音について</h2>
+
+    <h3>音を鳴らす・止める</h3>
+    <p><strong>「♪音 オン / ♪音 オフ」</strong>のボタンで切り替えます。端末が消音（マナーモード）になっていると鳴らないことがあります。</p>
+
+    <h3>音の種類を変えたい</h3>
+    <p>音モードは11種類あります。振り子の動きがそのまま音になります。</p>
+    <ul>
+      <li>音階（弦ごとの音）／メジャー（明るい）／和風（琴の音階）／アンビエント（幻想的）</li>
+      <li>ミニマル（静謐）／ローファイ（落ち着き）／ベル（きらきら）／アルペジオ（ポロロン）</li>
+      <li>共感覚（音と色）</li>
+      <li>ベイビー（こどもの音）／アニマル（動物の声）… この2つは買い切りで解除します（下記）</li>
+    </ul>
+
+    <h2>買い切りの追加音（ベイビー・アニマル）</h2>
+
+    <h3>音の名前に 🔒 がついています</h3>
+    <p>「ベイビー（こどもの音）」と「アニマル（動物の声）」の2つは、買い切りのApp内課金で解除します。
+    選ぶと案内が出るので、<strong>「購入して解除」</strong>を押してください。<strong>1回だけのお支払い</strong>で、
+    定期課金（サブスクリプション）はありません。日本での価格は160円です（国によって異なります）。</p>
+    <p>ほかの9種類の音と、振り子の機能はすべて無料でお使いいただけます。</p>
+
+    <h3>購入すると広告も消えますか？</h3>
+    <p>いいえ。この買い切りで解除されるのは<strong>上記2つの音モードだけ</strong>です。画面下部の広告はそのまま表示されます。
+    広告を消す買い切りは用意していません。</p>
+
+    <h3>機種を変えました。もう一度払う必要がありますか？（購入の復元）</h3>
+    <p>必要ありません。🔒 のついた音を選んだときに出る案内の<strong>「購入の復元」</strong>を押してください。
+    購入時と同じApple IDでサインインしていれば、追加のお支払いなしで元に戻ります。</p>
+    <p>「復元できる購入が見つかりません」と出る場合は、サインインしているApple IDが購入時と同じかご確認ください。</p>
+
+    <h3>横向きにすると「購入の復元」のボタンが画面の外に出て押せません</h3>
+    <p><strong>バージョン1.0.7で修正しました。</strong>App Storeでアプリを最新版に更新してください。
+    更新後は、横向きでも案内の中をスクロールしてボタンに届きます。</p>
+
+    <h3>電波のない場所でも購入した音は使えますか？</h3>
+    <p>使えます。一度購入すれば、機内モードや圏外でもベイビー・アニマルの音はそのまま鳴ります。</p>
+
+    <h2>広告とプライバシー</h2>
+
+    <h3>広告について</h3>
+    <p>画面下部にバナー広告が表示されます（Google AdMob）。アプリ自体は氏名・メールアドレス・位置情報などを集めません。
+    詳しくは<a href="pendula-privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+    <h3>欧州などで出た同意の画面を変更したい</h3>
+    <p>画面右上のパネルにある<strong>盾のボタン（プライバシーの選択）</strong>から、いつでも変更・撤回できます。
+    このボタンは、同意の取得が必要な地域の方にのみ表示されます。</p>
+    <p>なお、同意しない選択をされた場合も広告自体は表示されます（お客様に合わせた内容ではなくなります）。</p>
+
+    <h3>記録は別の端末へ引き継げますか？</h3>
+    <p>振り子の設定や選んだ言語は、お使いの端末の中にのみ保存されます。端末をまたいだ引き継ぎはできません。
+    買い切りの購入内容は、上記の「購入の復元」で引き継げます。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>上記で解決しない場合は、メールでお問い合わせください。数日以内の返信を心がけています。</p>
+    <p>アプリ画面右上の<strong>封筒のボタン（ご意見・不具合を送る）</strong>からも送れます。押すとお使いの端末のメールアプリが開き、
+    宛先・件名・アプリの版があらかじめ入った状態になります（送信はお客様ご自身の操作です）。</p>
+    <div class="contact-box">
+      <strong>連絡先:</strong><br>
+      <a href="mailto:chubbyjon.apps@gmail.com">chubbyjon.apps@gmail.com</a>
+    </div>
+  </section>
+
+  <section id="support-en" class="policy">
+
+    <p class="meta">App: Pendula — Chaos &amp; Sound (developer: chubbyjon)<br>
+    The app is available in 33 languages and follows your device language automatically.</p>
+
+    <h2>Moving the pendulum</h2>
+
+    <h3>Nothing moves when I open the app</h3>
+    <p>The pendulum starts at rest. Tap <strong>"Start"</strong> to set it going; tap again to "Stop".
+    <strong>"Reset"</strong> returns the pendulum to its original position.</p>
+    <p>You can also drag the pendulum to any position and then tap "Start" to let it fall from there. Even when you
+    try to start from the same spot, the path is different every time. That is not a bug: the tiniest difference grows
+    and grows, which is the chaos this app exists to show you.</p>
+
+    <h3>Changing the number of pendulums or links</h3>
+    <p>At the top of the screen you can choose a <strong>Count of 1 to 4</strong> and <strong>Links (joints) of 2 to 4</strong>.
+    More links make the motion more intricate; a higher count runs several pendulums at once.</p>
+
+    <h3>Changing the colors</h3>
+    <p>Pick one of four palettes from the swatches at the top: Neon, Aurora, Sunset and Mono.</p>
+
+    <h2>Sound</h2>
+
+    <h3>Turning sound on and off</h3>
+    <p>Use the <strong>"♪ Sound On / ♪ Sound Off"</strong> button. If your device is on silent, you may hear nothing.</p>
+
+    <h3>Changing the kind of sound</h3>
+    <p>There are eleven sound modes. The motion of the pendulum is what you hear.</p>
+    <ul>
+      <li>Scale / Major / Japanese (koto scale) / Ambient</li>
+      <li>Minimal / Lo-Fi / Bell / Arpeggio</li>
+      <li>Synesthesia (sound &amp; color)</li>
+      <li>Baby (kids' sounds) / Animal (animal sounds) — these two are unlocked by a one-time purchase (below)</li>
+    </ul>
+
+    <h2>The one-time purchase (Baby and Animal sounds)</h2>
+
+    <h3>Some sounds have a 🔒 next to them</h3>
+    <p>"Baby (kids' sounds)" and "Animal (animal sounds)" are unlocked by a one-time in-app purchase. Select one and the app
+    offers <strong>"Unlock"</strong>. It is a <strong>single payment</strong> — there is no subscription. The price is
+    $0.99 in the United States and varies by country.</p>
+    <p>The other nine sound modes and every pendulum feature are free.</p>
+
+    <h3>Does the purchase also remove the ads?</h3>
+    <p>No. The purchase unlocks <strong>those two sound modes only</strong>; the banner at the bottom of the screen stays.
+    There is no purchase that removes advertising.</p>
+
+    <h3>I got a new device. Do I have to pay again? (Restore Purchases)</h3>
+    <p>No. Select one of the 🔒 sounds and tap <strong>"Restore Purchases"</strong> in the message that appears.
+    As long as you are signed in with the same Apple ID you used to buy, the sounds come back at no extra cost.</p>
+    <p>If you see "No purchases found to restore", check that you are signed in with the same Apple ID as at the time of purchase.</p>
+
+    <h3>In landscape, the "Restore Purchases" button is off the screen and I cannot tap it</h3>
+    <p><strong>This was fixed in version 1.0.7.</strong> Please update the app in the App Store. After updating you can scroll
+    inside the message to reach the button in landscape as well.</p>
+
+    <h3>Do the purchased sounds work without a network connection?</h3>
+    <p>Yes. Once bought, the Baby and Animal sounds keep playing in airplane mode or out of coverage.</p>
+
+    <h2>Advertising and privacy</h2>
+
+    <h3>About the ads</h3>
+    <p>A banner ad is shown at the bottom of the screen (Google AdMob). The app itself collects no personal information such as
+    your name, email address or location. See the <a href="pendula-privacy.html">Privacy Policy</a> for details.</p>
+
+    <h3>I want to change the consent choice I made in Europe</h3>
+    <p>Use the <strong>shield button (Privacy options)</strong> in the panel at the top right of the screen to change or withdraw
+    your choice at any time. The button is shown only to users in regions where consent is required.</p>
+    <p>Please note that ads are still shown if you decline; they are simply no longer personalized.</p>
+
+    <h3>Can I move my settings to another device?</h3>
+    <p>Your pendulum settings and language choice are stored only on your device and cannot be transferred.
+    Your purchase can be carried over with "Restore Purchases" as described above.</p>
+
+    <h2>Contact</h2>
+    <p>If your question is not answered above, please email us. We aim to reply within a few days.</p>
+    <p>You can also use the <strong>envelope button (Send Feedback)</strong> at the top right of the app. It opens your device's
+    mail app with the address, subject and app version already filled in (you send the message yourself).</p>
+    <div class="contact-box">
+      <strong>Contact:</strong><br>
+      <a href="mailto:chubbyjon.apps@gmail.com">chubbyjon.apps@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    Pendula &mdash; Chaos &amp; Sound &nbsp;|&nbsp; &copy; 2026 Takashi Nemoto
+  </footer>
+
+</div>
+
+<script>
+  function showLang(lang) {
+    document.getElementById('support-ja').classList.toggle('active', lang === 'ja');
+    document.getElementById('support-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  }
+</script>
+
+</body>
+</html>
